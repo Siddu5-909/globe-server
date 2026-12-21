@@ -1,0 +1,14 @@
+{
+  "name": "tef-route-proxy",
+  "version": "2.0.0",
+  "private": true,
+  "description": "Route proxy for the TEF viewer. Holds the ORS key on the server side.",
+  "main": "server/server.js",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "start": "node server/server.js",
+    "start:local": "set PORT=8091&& node server/server.js"
+  }
+}

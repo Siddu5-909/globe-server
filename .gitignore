@@ -1,0 +1,6 @@
+# Secrets: never commit these. Set them in the host's environment settings instead.
+.env
+.env.*
+
+node_modules/
+npm-debug.log*
